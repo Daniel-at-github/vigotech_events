@@ -2,35 +2,35 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:https://www.meetup.com/sysarmy-galicia/events/310808576/
+DESCRIPTION:https://www.meetup.com/sysarmy-galicia/events/310386622/
 DURATION:PT2H
-DTSTART:20250905T180000Z
-SUMMARY:AdminCañas
-UID:178cd937-f29b-4648-8d48-32cd357f0a7a@178c.org
-URL:https://www.meetup.com/sysarmy-galicia/events/310808576/
+DTSTART:20250808T160000Z
+SUMMARY:OlivArmy: Tech + Beers
+UID:9f7e1d5a-803e-4c16-bba0-eddc779a50b4@9f7e.org
+URL:https://www.meetup.com/sysarmy-galicia/events/310386622/
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://www.meetup.com/sysarmy-galicia/events/307122209/
 DURATION:PT2H
 DTSTART:20250412T160000Z
 SUMMARY:OlivArmy: Tech + Beers
-UID:74375d27-541a-420c-8125-70203b698589@7437.org
+UID:fd30be4a-b5b4-4832-b741-978c41e14282@fd30.org
 URL:https://www.meetup.com/sysarmy-galicia/events/307122209/
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://www.meetup.com/sysarmy-galicia/events/312249141/
+DESCRIPTION:https://www.meetup.com/sysarmy-galicia/events/310808576/
 DURATION:PT2H
-DTSTART:20251205T190000Z
+DTSTART:20250905T180000Z
 SUMMARY:AdminCañas
-UID:ceeec4f3-9b6d-4e09-8acd-b50a48491092@ceee.org
-URL:https://www.meetup.com/sysarmy-galicia/events/312249141/
+UID:dfbbd958-b32e-4de8-9e2f-bf962facf586@dfbb.org
+URL:https://www.meetup.com/sysarmy-galicia/events/310808576/
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://www.meetup.com/sysarmy-galicia/events/308538771/
 DURATION:PT2H
 DTSTART:20250628T140000Z
 SUMMARY:OlivArmy: Tech + Beers
-UID:f3d21594-117a-421f-bde3-9ea4ac24c6b3@f3d2.org
+UID:ccacf5b6-2e5f-4c1c-adab-593a555e4bc7@ccac.org
 URL:https://www.meetup.com/sysarmy-galicia/events/308538771/
 END:VEVENT
 BEGIN:VEVENT
@@ -38,7 +38,7 @@ DESCRIPTION:https://www.meetup.com/sysarmy-galicia/events/310215144/
 DURATION:PT2H
 DTSTART:20250801T180000Z
 SUMMARY:AdminCañas
-UID:7b768e3b-753e-40b1-9f94-ef4297736803@7b76.org
+UID:857b5e88-348e-402a-8ec7-cf18038800fc@857b.org
 URL:https://www.meetup.com/sysarmy-galicia/events/310215144/
 END:VEVENT
 BEGIN:VEVENT
@@ -46,7 +46,7 @@ DESCRIPTION:https://www.meetup.com/sysarmy-galicia/events/307749845/
 DURATION:PT2H
 DTSTART:20250516T180000Z
 SUMMARY:AdminCañas Vigo
-UID:c7daa6e2-2b1e-44b9-9bee-449e41d3c243@c7da.org
+UID:aa15b7ff-315d-43cc-923a-3b8321a79aab@aa15.org
 URL:https://www.meetup.com/sysarmy-galicia/events/307749845/
 END:VEVENT
 BEGIN:VEVENT
@@ -54,15 +54,15 @@ DESCRIPTION:https://www.meetup.com/sysarmy-galicia/events/309384426/
 DURATION:PT2H
 DTSTART:20250726T180000Z
 SUMMARY:OlivArmy: Tech + Beers
-UID:0c9b67e4-d4f3-4598-a4a1-3bb2b5d3738f@0c9b.org
+UID:18ae5c99-69ba-4147-bf23-2c705ce6a9b5@18ae.org
 URL:https://www.meetup.com/sysarmy-galicia/events/309384426/
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://www.meetup.com/sysarmy-galicia/events/310386622/
+DESCRIPTION:https://www.meetup.com/sysarmy-galicia/events/312249141/
 DURATION:PT2H
-DTSTART:20250808T160000Z
-SUMMARY:OlivArmy: Tech + Beers
-UID:7b8286c4-429e-450a-aac3-aaef7fb67023@7b82.org
-URL:https://www.meetup.com/sysarmy-galicia/events/310386622/
+DTSTART:20251205T190000Z
+SUMMARY:AdminCañas
+UID:c96203b7-c2c3-424a-8098-ebf97d2d4918@c962.org
+URL:https://www.meetup.com/sysarmy-galicia/events/312249141/
 END:VEVENT
 END:VCALENDAR
